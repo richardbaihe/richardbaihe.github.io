@@ -79,6 +79,14 @@ img {
   text-align: left;
 }
 
+.profile-bio p {
+  margin: 0 0 1.2rem;
+}
+
+.profile-bio p:last-child {
+  margin-bottom: 0;
+}
+
 .profile-education {
   font-size: 1.4rem;
   color: #666;

@@ -1,24 +1,18 @@
 title: Richard's website
 author: Richard He Bai
-description: Academic homepage - Apple MLR Research Scientist working on self-improving LLMs, with prior work in speech representations and streaming generation
+description: Research Scientist at Apple MLR focused on foundation model pre-training, data efficiency, and learning from model-generated data.
 baseurl: ""
 url: "https://richardbaihe.github.io"
 markdown: kramdown
 
 # Profile
 avatar: /assets/img/avatar.jpeg
-bio: >-
-  I’m a Research Scientist at Apple MLR working on self-improving LLMs.
-research_approach: >-
-  My broader interest is in how models can learn from their own outputs and feedback, and interact with people in real time.
-research_methods: >-
-  I’ve developed methods for data-efficient pretraining
-  (<a href='https://arxiv.org/abs/2401.16380'>corpus rephrasing</a>),
-  LLM post-training (<a href='https://arxiv.org/abs/2604.01193'>self-distillation</a>
-  and <a href='https://arxiv.org/abs/2605.11299'>self-training from test-time scaling</a>),
-  and real-time speech agents (<a href='https://arxiv.org/abs/2407.15835'>speech tokenization</a>,
-  <a href='https://arxiv.org/abs/2505.19206'>streaming speech generation</a>,
-  and <a href='https://arxiv.org/abs/2509.00078'>on-device conversation</a>).
+bio: |-
+  I'm a Research Scientist at Apple MLR interested in building more capable and efficient foundation models, with a particular focus on pre-training, data efficiency, and learning from model-generated data.
+
+  My research spans the foundation model development stack, from data-efficient pre-training ([Rephrasing the Web](https://arxiv.org/abs/2401.16380)) and multimodal learning ([dMel](https://arxiv.org/abs/2407.15835), [SpeakStream](https://arxiv.org/abs/2505.19206)) to LLM post-training ([SSD](https://arxiv.org/abs/2604.01193), [DuST](https://arxiv.org/abs/2605.11299)) and evaluation of self-improving systems ([RSI-Inference](https://rsi-inference.com)).
+
+  I'm particularly interested in how better data and learning algorithms can push the intelligence frontier under finite compute budgets.
 education: >-
   I received my PhD in Computer Science from <a href='https://uwaterloo.ca'>UWaterloo</a>,
   advised by <a href='https://scholar.google.ca/citations?user=oGgPXFEAAAAJ&hl=en'>Ming Li</a>,

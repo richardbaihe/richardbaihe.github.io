@@ -22,10 +22,7 @@
       <a href="{{ site.social.linkedin }}" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
       <a href="{{ site.social.twitter }}" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
     </div>
-    <p class="profile-bio" itemprop="description">{{ site.bio }}</p>
-    {% if site.research_approach or site.research_methods %}
-    <p class="profile-bio">{{ site.research_approach }} {{ site.research_methods }}</p>
-    {% endif %}
+    <div class="profile-bio" itemprop="description">{{ site.bio | markdownify }}</div>
     <p class="profile-education">{{ site.education }}</p>
   </section>
 
