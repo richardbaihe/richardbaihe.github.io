@@ -58,9 +58,9 @@
   title: "ChipChat: Low-Latency Cascaded Conversational Agent in MLX"
   featured_news: true
   summary: '<a href="https://arxiv.org/abs/2509.00078">ChipChat</a>, our <strong>low-latency on-device voice agent</strong>, won the <strong>Best Demo Paper Award</strong> at IEEE ASRU 2025.'
-  authors: "Tatiana Likhomanenko*, Luke Carlson*, <strong>Richard He Bai*</strong>, Zijin Gu*, Han Tran*, Zakaria Aldeneh*, Yizhe Zhang, Ruixiang Zhang, Huangjie Zheng, Navdeep Jaitly"
+  authors: "Tatiana Likhomanenko*, <strong>Richard He Bai*</strong>, Zijin Gu*, Zakaria Aldeneh*, Shiladitya Dutta*, Luke Carlson*, Han Tran*, Yizhe Zhang, Ruixiang Zhang, Huangjie Zheng, Navdeep Jaitly*"
   venue: "IEEE ASRU 2025 (Best Demo)"
-  note: "*equal contribution"
+  note: "*core contributors"
   links:
     - label: pdf
       url: "https://arxiv.org/abs/2509.00078"
